@@ -1,0 +1,14 @@
+FE-08 — ERROR STATES, EMPTY STATES, EDGE CASES
+
+DELIVERABLE LINKS (paste one public URL per line in the portal)
+https://YOUR-PROJECT.vercel.app
+https://drive.google.com/YOUR-RECORDING-OR-SCREENSHOTS
+
+NOTES FOR REVIEWERS
+Implemented first-run and no-results empty states, whitespace validation, layout-matched loading skeletons, route and useChat error handling, network/429/mid-stream recovery, and a retry action that only re-runs the failed message. Added deterministic reviewer controls for slow, network, mid-stream, rate-limit, and no-results testing. The interface uses 100dvh, safe-area padding, 16px mobile input text, contained scrolling, and responsive states for Mobile Safari.
+
+RECORDING CHECKLIST
+1. Normal lead-scoring happy path.
+2. Mid-stream failure followed by working Retry.
+3. Rate-limit or no-results state.
+4. Mobile responsive view.
